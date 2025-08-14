@@ -1,0 +1,10 @@
+footer{
+    background-color: #e5a288;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    color: #f0f0f0;
+    font-size: 20px;
+    font-weight: bold;
+}
